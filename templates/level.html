@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Level {{ level }}</h2>
+
+<h3>💯 Score: {{ score }}</h3>
+
+<p>❓ {{ question }}</p>
+
+{% if error %}
+    <p style="color:red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST">
+    <input type="text" name="answer" required>
+    <button type="submit">Submit</button>
+</form>
+
+{% endblock %}

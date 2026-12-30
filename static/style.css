@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', monospace;
+
+    background: url('https://png.pngtree.com/thumb_back/fh260/background/20230706/pngtree-free-passage-yearning-photorealistic-3d-render-of-a-person-longing-to-image_3787146.jpg')
+        no-repeat center center fixed;
+    background-size: cover;
+
+    color: #ff1a1a;
+    text-align: center;
+}
+
+/* Main Container      https://images.unsplash.com/photo-1509248961158-e54f6934749c*/
+.container {
+    margin-top: 100px;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 40px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 0 0 25px red;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-shadow: 0 0 10px red, 0 0 20px darkred;
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: black;
+    color: red;
+    border: 2px solid red;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background: red;
+    color: black;
+    box-shadow: 0 0 15px red;
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    margin: 10px;
+    font-size: 16px;
+    border: 2px solid red;
+    background: black;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Error Message / Paragraph */
+p {
+    font-size: 18px;
+}
+
+/* Glowing Effect */
+.glow {
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px red;
+    }
+
+    to {
+        text-shadow: 0 0 20px red, 0 0 30px darkred;
+    }
+}
+
+/* Link Styling */
+a {
+    color: red;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+a:hover {
+    text-shadow: 0 0 10px red;
+}

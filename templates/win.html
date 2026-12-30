@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>🎉 YOU ESCAPED! 🎉</h1>
+
+<h2>🏆 Final Score: {{ score }}</h2>
+
+<a href="/start">
+    <button>🔁 Play Again</button>
+</a>
+
+<br><br>
+
+<a href="/logout">
+    <button>🚪 Exit Game</button>
+</a>
+
+{% endblock %}
